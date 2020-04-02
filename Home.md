@@ -1,4 +1,4 @@
-Welcome to the Sonic The Hedgehog in C++ wiki!
+# Welcome to the Sonic The Hedgehog in C++ wiki! Please note this Wiki is dated and will be updated with each new version release.
 
 ![](https://i.imgur.com/jr7VO23.png)
 
